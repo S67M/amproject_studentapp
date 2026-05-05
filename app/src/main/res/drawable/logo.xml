@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="#212529">
+    <!-- A generic graduation cap / school icon as a placeholder for your logo -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,3L1,9L4,10.63L4,17.09C4,18.84 7.58,20.27 12,20.27C16.42,20.27 20,18.84 20,17.09L20,10.63L21,10.09V17H23V9L12,3M18.82,9L12,12.72L5.18,9L12,5.28L18.82,9M12,18.27C9.53,18.27 7.73,17.5 7.15,16.81C7.15,16.81 7.15,16.8 7.14,16.79L7.14,12.35L11.5,14.73L12,15L12.5,14.73L16.86,12.35L16.86,16.79C16.85,16.8 16.85,16.81 16.85,16.81C16.27,17.5 14.47,18.27 12,18.27Z"/>
+</vector>
